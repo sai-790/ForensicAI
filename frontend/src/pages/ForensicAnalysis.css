@@ -1,0 +1,272 @@
+
+.fa-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #e2e8f0;
+}
+
+.fa-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #22d3ee;
+}
+
+.fa-heading h1 {
+  margin: 0 0 8px;
+  color: #f8fafc;
+  font-size: 28px;
+}
+
+.fa-heading p {
+  color: #94a3b8;
+  margin: 0;
+  font-size: 14px;
+}
+
+.fa-panel {
+  background: #111c2e;
+  border: 1px solid #29384d;
+  border-radius: 14px;
+  padding: 24px;
+  min-width: 0;
+}
+
+.fa-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #67e8f9;
+  font-size: 18px;
+  margin: 0 0 20px;
+}
+
+.fa-panel select {
+  width: 100%;
+  padding: 13px;
+  background: #0b1424;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #e2e8f0;
+  outline: none;
+  font-size: 14px;
+}
+
+.fa-panel select:focus {
+  border-color: #22d3ee;
+}
+
+.fa-file-info {
+  background: #0b1424;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.fa-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.fa-primary,
+.fa-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fa-primary {
+  background: #22d3ee;
+  border: 1px solid #22d3ee;
+  color: #071522;
+}
+
+.fa-secondary {
+  background: #123047;
+  border: 1px solid #256078;
+  color: #67e8f9;
+}
+
+.fa-primary:hover,
+.fa-secondary:hover {
+  filter: brightness(1.15);
+}
+
+.fa-primary:disabled,
+.fa-secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.fa-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.fa-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #111c2e;
+  border: 1px solid #29384d;
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.fa-stat svg {
+  color: #22d3ee;
+}
+
+.fa-stat span,
+.fa-stat small {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.fa-stat strong {
+  color: #67e8f9;
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+
+.fa-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-bottom: 1px solid #29384d;
+  padding: 14px 0;
+}
+
+.fa-detail span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.fa-detail code {
+  color: #e2e8f0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.fa-warning {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  background: rgba(245, 158, 11, 0.09);
+  border-left: 3px solid #f59e0b;
+  padding: 14px;
+  color: #fcd34d;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.fa-empty,
+.fa-loading {
+  text-align: center;
+  padding: 65px 20px;
+  color: #94a3b8;
+}
+
+.fa-empty svg,
+.fa-loading svg {
+  color: #22d3ee;
+}
+
+.fa-empty h2 {
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.fa-loading svg {
+  animation: fa-spin 1.2s linear infinite;
+}
+
+@keyframes fa-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fa-panel details {
+  background: #0b1424;
+  border: 1px solid #29384d;
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 12px;
+}
+
+.fa-panel summary {
+  color: #67e8f9;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.fa-panel pre {
+  max-height: 420px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.fa-table-wrap {
+  overflow-x: auto;
+}
+
+.fa-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.fa-table th {
+  background: #1e293b;
+  color: #94a3b8;
+  text-align: left;
+  padding: 14px;
+}
+
+.fa-table td {
+  border-bottom: 1px solid #29384d;
+  padding: 14px;
+}
+
+.fa-disclaimer {
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .fa-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fa-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fa-panel {
+    padding: 16px;
+  }
+
+  .fa-heading h1 {
+    font-size: 22px;
+  }
+}

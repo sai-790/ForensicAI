@@ -1,0 +1,50 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Forensic evidence
+uploads/
+evidence/
+reports/
+
+# ML datasets and models
+data/
+*.joblib
+*.pkl
+*.npy
+*.npz
+*.tar.bz2
+*.jsonl
+
+# Backups and logs
+*.backup
+*.bak
+*.log
+*.tmp
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local forensic test files
+backend/custody-test.txt
+backend/metadata-test.txt
+backend/sample-evidence.txt
+frontend/vault-test.txt
